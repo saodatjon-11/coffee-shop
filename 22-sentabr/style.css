@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: #121517;
+    color: white;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav {
+    display: flex;
+    gap: 94px;
+    padding-top: 48px;
+}
+
+.menu {
+    display: flex;
+    gap: 93px;
+}
+
+a {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.header-center {
+    display: flex;
+    justify-content: space-between;
+}
+
+h1 {
+    color: white;
+    font-size: 80px;
+}
+
+span {
+    color: aquamarine;
+}
+
+.header-cente-text {
+    margin-top: 54px;
+    line-height: 28px;
+    margin-bottom: 54px;
+}
+
+.btn {
+    color: white;
+    background-color: #35C66B;
+    padding: 20px 78px;
+    border: none;
+     border-radius: 100px;
+}
+
+.btn-dark {
+    background-color: #121517;
+    color: white;
+    border: 1px solid white;
+    padding: 20px 53px;
+    border-radius: 100px;
+    margin-left: 16PX;
+}
+.numbers{
+    display: flex;
+    align-items: center;
+    gap: 46px;
+    margin-top: 54px;
+}
+h2{
+    font-size: 62px;
+}
+
+.header-center__right {
+    position: relative;
+}
+.ellipse-two{
+    position: absolute;
+    top: 20px;
+    right: -180px;
+    z-index: -1;
+}
+.vector{
+    position: absolute;
+    top: 200px;
+     right: -180px;
+    z-index: -1;
+}
+
+.white-cards{
+    width: 1030px;
+    height: 372px;
+    background-color: #FBFBFB;
+    margin: 0 auto;
+    margin-top: 80px;
+    border-radius: 46px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 78px 20px 78px;
+}
+.wehave{
+    position: absolute;
+    top: -87px;
+    left: -90px;
+}
+.white-cards_box{
+    text-align: center;
+}
+.white-cards_box h3{
+    color: #121517;
+    line-height: 32px;
+
+}
+.white-cards_box p{
+    color: #121517;
+line-height: 25px;
+}
+.delicious{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.delicious-title{
+    font-size: 80px;
+    font-weight: 800;
+}
+
+.delicious-text{
+    margin: 63px 0;
+    font-size: 20px;
+    line-height: 30px;
+    color: #35C66B;
+}
+
+.process{
+    position: relative;
+    width: 447px; 
+    height: 275px;
+    background-image: url("./pro.png");
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.process-btn{
+    padding: 20px 50px;
+    background-color: #35C66B;
+    border-radius: 80px;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.propcess-img{
+    position: absolute;
+    z-index: -1;
+    top: -244px;
+    right: -110px;
+}
